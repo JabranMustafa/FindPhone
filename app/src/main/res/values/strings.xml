@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Find Phone</string>
+    <string name="device_admin_explanation">For experimentation purposes only</string>
+    <string name="compliant">Your password is compliant!</string>
+    <string name="not_compliant">Your password is not compliant! Submit to my authority!</string>
+    <string name="password_failed">You will never break into this device!</string>
+    <string name="password_success">Congratulations!</string>
+    <string name="find_my_lost_phone">Find My Lost Phone</string>
+    <string name="open">Open</string>
+
+    <string name="close">Close</string>
+    <string name="whistle_to_find_phone">Whistle to Find Phone</string>
+    <string name="voice_dialogue">We are getting the mic access because when the app is not open you can find your phone by saying the specific word you entered or by saying default word.</string>
+    <string name="sim_dialog">You cant uninstall app if your admin manager is active . For uninstall you should deactivate admin manager for deactive you should press deactivate button.</string>
+    <string name="help_text">This is the app through which you can secure your mobile.\n1:By using a voice recognizer you can easily find your mobile by saying a specific word.\n2: By using charging removal it will alert you when the mobile is discharge.\n3: By using sim removal you will get alerted when anyone tries to remove your sim.\n4: By using touch mobile will start ringing when anybody touch your mobile screen.\n 5: By using lock your mobile starts ringing after two invalid attempts.\n\nNote:All features will start working when you click on start button of every function.</string>
+    <!--test ads-->
+<!--        <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+        <string name="admob_banner_id">ca-app-pub-3940256099942544/6300978111</string>
+        <string name="intertisial">ca-app-pub-3940256099942544/1033173712</string>-->
+
+    <!--original ads-->
+    <string name="admob_app_id"></string>
+    <string name="admob_banner_id"></string>
+    <string name="intertisial"></string>
+
+</resources>
